@@ -95,7 +95,7 @@ export default function About() {
   }, [hash]);
 
   return (
-    <section className="max-w-7xl mx-auto px-6 py-20">
+    <section className="max-w-7xl mx-auto px-6 pt-8 pb-16 lg:pt-12 lg:pb-20">
 
       {/* ABOUT ME */}
 

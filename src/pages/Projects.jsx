@@ -20,7 +20,7 @@ export default function Projects() {
         );
 
   return (
-    <section className="max-w-7xl mx-auto px-6 py-20">
+    <section className="max-w-7xl mx-auto px-6 pt-8 pb-16 lg:pt-12 lg:pb-20">
 
       <p className="text-purple-700 font-semibold mb-3">
         MY WORK

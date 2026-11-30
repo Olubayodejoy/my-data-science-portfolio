@@ -2,7 +2,7 @@ import { Mail, Code, Users } from "lucide-react";
 
 export default function Contact() {
   return (
-    <section className="max-w-4xl mx-auto px-6 py-24 text-center">
+    <section className="max-w-4xl mx-auto px-6 pt-8 pb-16 lg:pt-12 lg:pb-20 text-center">
 
       <p className="text-purple-700 font-semibold mb-3">
         LET'S CONNECT
