@@ -52,7 +52,7 @@ export default function Home() {
       {/* HERO SECTION */}
 
       <section className="bg-gradient-to-br from-purple-50 via-white to-violet-100">
-        <div className="max-w-7xl mx-auto px-6 py-20 lg:py-28 grid md:grid-cols-2 gap-12 items-center">
+        <div className="max-w-7xl mx-auto px-6 pt-8 pb-16 lg:pt-12 lg:pb-20 grid md:grid-cols-2 gap-12 items-center">
 
           <div>
             <p className="text-purple-700 font-semibold tracking-wide mb-5">
