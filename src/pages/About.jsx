@@ -1,12 +1,13 @@
 import { useEffect } from "react";
 import { useLocation } from "react-router-dom";
 import { Briefcase, GraduationCap } from "lucide-react";
-import profile from "../assets/joy.jpg";
+import profile from "../assets/joy1.jpg";
 
 const skills = {
   "Programming & Databases": [
     "Python",
     "SQL",
+    "PostgreSQL",
     "SQLite",
     "Git",
     "GitHub",
@@ -35,6 +36,12 @@ const skills = {
     "Seaborn",
     "Streamlit",
     "Flask",
+  ],
+  "Web Scraping & Automation": [
+  "Selenium",
+  "Playwright",
+  "Regular Expressions (Regex)",
+  "Web Scraping",
   ],
 };
 
@@ -345,10 +352,6 @@ export default function About() {
 
             <p className="text-gray-500 mt-1">
               2022–2026
-            </p>
-
-            <p className="text-purple-800 mt-3 font-semibold">
-              Second Class Upper Division
             </p>
 
           </div>

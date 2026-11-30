@@ -7,7 +7,7 @@ import { projects } from "../data/projects";
 const skills = [
   {
     title: "Programming & Databases",
-    tools: ["Python", "SQL", "SQLite", "Git", "GitHub"],
+    tools: ["Python", "SQL", "PostgreSQL", "SQLite", "Git", "GitHub"],
   },
   {
     title: "Data Analytics",
@@ -20,6 +20,10 @@ const skills = [
   {
     title: "Visualization & Deployment",
     tools: ["Matplotlib", "Seaborn", "Streamlit", "Flask"],
+  },
+  {
+  title: "Web Scraping & Automation",
+  tools: ["Selenium", "Playwright", "Regex", "Web Scraping"],
   },
 ];
 
