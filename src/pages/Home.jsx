@@ -281,7 +281,7 @@ export default function Home() {
 
         <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-7">
 
-          {projects.slice(0, 5).map((project) => (
+          {projects.slice(0, 6).map((project) => (
             
             <ProjectCard key={project.id} project={project} />
           ))}

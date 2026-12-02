@@ -3,6 +3,8 @@ import novatrust from "../assets/projects/novatrust.jpg";
 import customerSupport from "../assets/projects/customer-support-dashboard.jpg";
 import salesDashboard from "../assets/projects/sales-dashboard.jpg";
 import retailLoyalty from "../assets/projects/retail-loyalty.png";
+import logistics from "../assets/projects/logistics-reliability.jpg";
+
 
 export const projects = [
   {
@@ -72,5 +74,23 @@ export const projects = [
   ],
   status: "Completed",
   github: "https://github.com/Olubayodejoy/retail-promotion-loyalty-analysis",
+},
+{
+  id: "logistics-reliability",
+  title: "Logistics Reliability & Operational Bottleneck Analysis",
+  category: "Data Analytics",
+  domain: "Logistics & Operations Analytics",
+  image: logistics,
+  description:
+    "A SQL-based analysis of 261,801 parcel pickups, investigating service reliability, pickup timing deviations, regional operational bottlenecks and courier workload to support operational decision-making.",
+  tools: [
+    "SQL",
+    "SQLite",
+    "CTEs",
+    "Window Functions",
+    "Excel",
+  ],
+  status: "Completed",
+  github: "https://github.com/Olubayodejoy/logistics-reliability-analysis",
 },
 ];
