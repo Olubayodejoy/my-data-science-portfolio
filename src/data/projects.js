@@ -2,6 +2,7 @@ import heartwise from "../assets/projects/heartwise.jpg";
 import novatrust from "../assets/projects/novatrust.jpg";
 import customerSupport from "../assets/projects/customer-support-dashboard.jpg";
 import salesDashboard from "../assets/projects/sales-dashboard.jpg";
+import retailLoyalty from "../assets/projects/retail-loyalty.png";
 
 export const projects = [
   {
@@ -54,4 +55,22 @@ export const projects = [
     status: "Completed",
     github: "https://github.com/Olubayodejoy/sales-report-automation",
   },
+  {
+  id: "retail-promotion-loyalty",
+  title: "Retail Promotion Effectiveness & Customer Loyalty Intelligence",
+  category: "Data Analytics",
+  domain: "Retail & Customer Intelligence",
+  image: retailLoyalty,
+  description:
+    "An end-to-end PostgreSQL analysis of over 39 million records across eight relational tables, investigating promotional performance, coupon redemption, repeat purchasing behavior and customer loyalty.",
+  tools: [
+    "SQL",
+    "PostgreSQL",
+    "CTEs",
+    "Window Functions",
+    "Customer Segmentation",
+  ],
+  status: "Completed",
+  github: "https://github.com/Olubayodejoy/retail-promotion-loyalty-analysis",
+},
 ];
